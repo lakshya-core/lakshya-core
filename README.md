@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm an ECE student currently studying at SRM University, Kattankulathur.<br>I’m a second-year engineering student passionate about coding, electronics, and building practical projects. I enjoy developing small applications, exploring AI-based ideas, and creating digital design projects. Through this GitHub profile, I share my projects, practice new technologies, and track my progress as a developer.
+I'm an ECE student currently studying at SRM University, Kattankulathur.<br>I’m a third-year engineering student passionate about coding, electronics, and building practical projects. I enjoy developing small applications, exploring AI-based ideas, and creating digital design projects. Through this GitHub profile, I share my projects, practice new technologies, and track my progress as a developer.
 
 
 ## 🌐 Socials:
